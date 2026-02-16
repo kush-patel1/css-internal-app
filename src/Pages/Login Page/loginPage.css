@@ -1,0 +1,388 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+.ccs-root {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  color: rgba(235, 251, 243, 0.92);
+}
+
+
+.ccs-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #041931 0%, #20375f 35%, #0f4f5a 100%);
+  opacity: 0.97;
+}
+
+.ccs-bg-waves {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(900px 500px at 30% 22%, rgba(184, 208, 204, 0.16), transparent 62%),
+    radial-gradient(900px 540px at 72% 65%, rgba(92, 148, 132, 0.14), transparent 60%);
+  opacity: 0.9;
+}
+
+
+.ccs-bg-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at 55% 35%, black 0%, transparent 70%);
+}
+
+.ccs-blob {
+  position: absolute;
+  border-radius: 999px;
+  background: radial-gradient(
+    circle at 30% 25%,
+    rgba(184, 208, 204, 0.35),
+    rgba(92, 148, 132, 0.18) 42%,
+    transparent 70%
+  );
+  opacity: 0.55;
+  filter: blur(1px);
+}
+
+
+.ccs-blob-1 {
+  width: 520px;
+  height: 520px;
+  left: -160px;
+  top: 90px;
+}
+
+.ccs-blob-2 {
+  width: 420px;
+  height: 420px;
+  right: 120px;
+  top: 60px;
+}
+
+.ccs-blob-3 {
+  width: 560px;
+  height: 560px;
+  right: -220px;
+  bottom: -200px;
+}
+
+.ccs-shell {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px;
+}
+
+.ccs-header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+.ccsBrand {
+  display: flex;
+  flex-direction: row;      
+  align-items: center;     
+  gap: 10px;             
+}
+
+
+.ccsMark {
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  background: #e6e9e9;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.ccsLogo {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+.ccs-brand-text {
+  font-weight: 600;
+  letter-spacing: 0.02px;
+}
+
+.ccs-header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.ccs-header-link {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.9);
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.ccs-header-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ccs-main {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.ccs-left,
+.ccs-right {
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.ccs-left-inner {
+  padding: 44px 44px 38px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ccs-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  width: fit-content;
+  font-size: 12px;
+}
+
+.ccs-title {
+  margin: 18px 0 12px;
+  font-size: 40px;
+  line-height: 1.08;
+  letter-spacing: -0.6px;
+}
+
+.ccs-subtitle {
+  margin: 0;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.7;
+  font-size: 13px;
+}
+
+.ccs-left-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.ccs-primary,
+.ccs-secondary {
+  border-radius: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ccs-primary {
+  background: rgba(0, 0, 0, 0.28);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.ccs-primary:hover {
+  background: rgba(0, 0, 0, 0.36);
+}
+
+.ccs-secondary {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ccs-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ccs-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+}
+
+.ccs-card {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 24px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(18px);
+  position: relative;
+  overflow: hidden;
+}
+
+.ccs-card-glow {
+  position: absolute;
+  inset: -40px;
+  background: radial-gradient(520px 280px at 25% 18%, rgba(255, 255, 255, 0.18), transparent 58%),
+    radial-gradient(520px 320px at 85% 70%, rgba(255, 255, 255, 0.12), transparent 65%);
+  pointer-events: none;
+}
+
+.ccs-card-head {
+  text-align: center;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 1;
+}
+
+.ccs-card-kicker {
+  font-size: 21px;
+  letter-spacing: 1.6px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.ccs-card-sub {
+  margin-top: 8px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.ccs-form {
+  position: relative;
+  z-index: 1;
+}
+
+.ccs-field {
+  margin-bottom: 14px;
+}
+
+.ccs-label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 7px;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ccs-input {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+}
+
+.ccs-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.ccs-submit {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.28);
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.ccs-submit:hover {
+  background: rgba(0, 0, 0, 0.36);
+}
+
+.ccs-arrow {
+  font-size: 16px;
+}
+
+.ccs-link {
+  width: 100%;
+  margin-top: 10px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+}
+
+.ccs-link:hover {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.ccs-mini-nav {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ccs-mini-nav button {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.86);
+  padding: 8px 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.ccs-mini-nav button:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 980px) {
+  .ccs-main {
+    grid-template-columns: 1fr;
+  }
+
+  .ccs-left-inner {
+    padding: 36px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .ccs-left-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
